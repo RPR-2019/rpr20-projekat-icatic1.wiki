@@ -18,3 +18,6 @@ Osim opcija izbora gamemodea bio bi tu i button koji vodi na LeaderBoards za tu 
 Mozda bi se moglo dodati nesto kao MyProfile gdje bi vidjeli prikaz njegovih podataka koje on zeli da javno pokazuje, njegova aktivnost,odigranih kvizova, tacnih odgovora, sati igranja ...<br/>
 Također mozda bi se moglo dodati da napuštanje prozora kviza završava kviz tj gubljenje fokusa tog prozora(sprječavanje varanja)
 
+Odgovor na intervju:
+
+Kako je ideja i sam rad aplikacije poprilično detaljno opisan, nemam specijalnih dodatnih pitanja. Sve vezano za naziv aplikacije, izgled, muziku i slične stvari ostavljam Vama na izbor. Da li ste razmišljali o mogućnosti predlaganja pitanja za određene tematike od strane korisnika? Da li postoji administratorska strana? Ako da, da li bi u sluaju predlaganja pitanja administrator odobravao ista na osnovu nekih kriterija?
